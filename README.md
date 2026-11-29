@@ -66,3 +66,63 @@ sur la moyenne de points par tour.
 ```
 python -m unittest -v
 ```
+
+---
+
+# Partie 2 — Sujet B : le jeu du tee-shirt
+
+Journaux : [partie_2/journal_mesti2.md](partie_2/journal_mesti2.md) (MESTI),
+[partie_2/journal_mbarki2.md](partie_2/journal_mbarki2.md) (M'BARKI).
+
+```
+partie_2/
+  moteur.py              population, paires, gains, mémoire ; règles du cours (MESTI)
+  lancer_mesti.py        étape 1, têtus, voisinage (MESTI)
+  graphiques_mesti.py    graphiques et captures de MESTI (nécessite matplotlib)
+  regles_mbarki.py       nouvelles règles de l'étape 2 (M'BARKI)
+  lancer_mbarki.py       nouvelles règles, mémoire, gains asymétriques (M'BARKI)
+resultats/partie_2/      sorties des simulations
+captures/partie_2/       graphiques et captures
+```
+
+Paramètres par défaut : 20 agents, graines 0 à 199, 500 tours au maximum,
+mémoire de 10 rencontres, gains +2 si même couleur et −1 sinon. Toutes les
+commandes se lancent depuis la racine du dépôt.
+
+Étape 1 — jeu de base, deux règles du cours :
+
+```
+python -B -m partie_2.lancer_mesti base
+python -B -m partie_2.lancer_mesti base --essais 2000
+```
+
+Étape 2 — nouvelles règles comparées aux règles du cours :
+
+```
+python -B -m partie_2.lancer_mbarki regles --moteur partie_2.moteur
+```
+
+Étape 3 — modifications :
+
+```
+python -B -m partie_2.lancer_mesti tetus
+python -B -m partie_2.lancer_mesti voisinage
+python -B -m partie_2.lancer_mbarki memoire --moteur partie_2.moteur
+python -B -m partie_2.lancer_mbarki gains --moteur partie_2.moteur
+```
+
+Graphiques (après les commandes de MESTI, sorties enregistrées dans
+`resultats/partie_2/`) :
+
+```
+python -B -m partie_2.graphiques_mesti
+```
+
+Options de `lancer_mesti` : `--agents N` (pair), `--essais N`,
+`--graine-debut N`, `--tours N`, `--memoire N`.
+
+Tests :
+
+```
+python -B -m unittest -v tests.test_dilemme partie_2.test_moteur partie_2.test_mbarki partie_2.test_mesti
+```

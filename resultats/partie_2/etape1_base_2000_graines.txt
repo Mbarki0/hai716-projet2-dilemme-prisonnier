@@ -1,0 +1,7 @@
+base | 20 agents | graines 0 à 1999 | 500 tours maximum | mémoire 10
+Majorité simple : 2000/2000 accords (100.0%) | rouge 1003 | bleu 997 | durée : moyenne 14.0, médiane 13, max 57
+    couleur majoritaire au départ gagnante : 1621/1649 accords (départs à égalité exclus : 351)
+    accord toujours présent au tour 500 : 2000/2000 accords
+Récompense cumulée : 2000/2000 accords (100.0%) | rouge 994 | bleu 1006 | durée : moyenne 16.8, médiane 16, max 61
+    couleur majoritaire au départ gagnante : 1599/1649 accords (départs à égalité exclus : 351)
+    accord toujours présent au tour 500 : 2000/2000 accords

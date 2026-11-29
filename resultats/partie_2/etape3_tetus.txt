@@ -1,0 +1,21 @@
+tetus | 20 agents | graines 0 à 199 | 500 tours maximum | mémoire 10
+--- Majorité simple
+aucun têtu : 200/200 accords (100.0%) | rouge 114 | bleu 86 | durée : moyenne 13.8, médiane 13, max 42
+1 têtu rouge : 154/200 accords (77.0%) | rouge 154 | bleu 0 | durée : moyenne 12.9, médiane 12.5, max 35
+    accord des non-têtus : 200/200 | rouge 154 | bleu 46 | durée : moyenne 13.8, médiane 13, max 46
+2 têtus rouges : 179/200 accords (89.5%) | rouge 179 | bleu 0 | durée : moyenne 11.2, médiane 11, max 36
+    accord des non-têtus : 200/200 | rouge 179 | bleu 21 | durée : moyenne 12.4, médiane 11, max 55
+4 têtus rouges : 199/200 accords (99.5%) | rouge 199 | bleu 0 | durée : moyenne 7.8, médiane 7, max 22
+    accord des non-têtus : 200/200 | rouge 199 | bleu 1 | durée : moyenne 7.9, médiane 7, max 22
+2 rouges + 2 bleus : 0/200 accords (0.0%) | rouge 0 | bleu 0 | durée : aucune
+    accord des non-têtus : 200/200 | rouge 103 | bleu 97 | durée : moyenne 17.9, médiane 16, max 53
+--- Récompense cumulée
+aucun têtu : 200/200 accords (100.0%) | rouge 110 | bleu 90 | durée : moyenne 16.8, médiane 16, max 61
+1 têtu rouge : 146/200 accords (73.0%) | rouge 146 | bleu 0 | durée : moyenne 16.0, médiane 14, max 52
+    accord des non-têtus : 200/200 | rouge 146 | bleu 54 | durée : moyenne 16.7, médiane 16, max 52
+2 têtus rouges : 169/200 accords (84.5%) | rouge 169 | bleu 0 | durée : moyenne 14.2, médiane 13, max 40
+    accord des non-têtus : 200/200 | rouge 169 | bleu 31 | durée : moyenne 15.4, médiane 14, max 50
+4 têtus rouges : 196/200 accords (98.0%) | rouge 196 | bleu 0 | durée : moyenne 10.5, médiane 10, max 37
+    accord des non-têtus : 200/200 | rouge 196 | bleu 4 | durée : moyenne 11.0, médiane 10, max 54
+2 rouges + 2 bleus : 0/200 accords (0.0%) | rouge 0 | bleu 0 | durée : aucune
+    accord des non-têtus : 200/200 | rouge 109 | bleu 91 | durée : moyenne 20.4, médiane 19, max 74

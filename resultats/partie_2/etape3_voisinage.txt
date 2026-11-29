@@ -1,0 +1,16 @@
+voisinage | 20 agents | graines 0 à 199 | 500 tours maximum | mémoire 10
+grille : 4x5, bords reliés (tore), 4 voisins ; anneau : 2 voisins
+--- Majorité simple
+mélange (base) : 200/200 accords (100.0%) | rouge 114 | bleu 86 | durée : moyenne 13.8, médiane 13, max 42
+    agents sans partenaire par tour : 0.00 sur 20
+grille torique : 200/200 accords (100.0%) | rouge 118 | bleu 82 | durée : moyenne 49.5, médiane 26, max 446
+    agents sans partenaire par tour : 1.50 sur 20
+anneau : 111/200 accords (55.5%) | rouge 62 | bleu 49 | durée : moyenne 162.1, médiane 122, max 493
+    agents sans partenaire par tour : 2.47 sur 20
+--- Récompense cumulée
+mélange (base) : 200/200 accords (100.0%) | rouge 110 | bleu 90 | durée : moyenne 16.8, médiane 16, max 61
+    agents sans partenaire par tour : 0.00 sur 20
+grille torique : 167/200 accords (83.5%) | rouge 91 | bleu 76 | durée : moyenne 51.9, médiane 31, max 478
+    agents sans partenaire par tour : 1.50 sur 20
+anneau : 79/200 accords (39.5%) | rouge 45 | bleu 34 | durée : moyenne 181.4, médiane 162, max 464
+    agents sans partenaire par tour : 2.47 sur 20
