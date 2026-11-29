@@ -1,33 +1,39 @@
 # HAI716 — Projet 2
 
-Tournoi du dilemme du prisonnier itéré.
+Deux parties : le tournoi du dilemme du prisonnier itéré et le jeu du
+tee-shirt (sujet B).
 
-## Auteurs
+## Journaux de bord
 
-Mohammed M'BARKI — journal : [journal_mbarki.md](journal_mbarki.md)
-Mohamed MESTI — journal : [journal_mesti.md](journal_mesti.md)
+| Étudiant | Partie 1 — Tournoi d'Axelrod | Partie 2 — Jeu du tee-shirt |
+|---|---|---|
+| Mohammed M'BARKI | [Journal de la partie 1](journal_mbarki.md) | [Journal de la partie 2](partie_2/journal_mbarki2.md) |
+| Mohamed MESTI | [Journal de la partie 1](journal_mesti.md) | [Journal de la partie 2](partie_2/journal_mesti2.md) |
 
-## Objectif
+## Arborescence du dépôt
+
+```text
+README.md              journaux et commandes de reproduction
+journal_mbarki.md      journal de M'BARKI pour la partie 1
+journal_mesti.md       journal de MESTI pour la partie 1
+dilemme/               moteur et stratégies de la partie 1
+tests/                 tests de la partie 1
+partie_2/              code, tests et journaux du jeu du tee-shirt
+captures/              images de la partie 1, puis de la partie 2 dans partie_2/
+resultats/             sorties de la partie 1, puis de la partie 2 dans partie_2/
+```
+
+## Partie 1 — Tournoi d'Axelrod
 
 Construire un moteur de tournoi permettant de faire s'affronter différentes
 stratégies du dilemme du prisonnier itéré, puis étudier l'effet de nouvelles
 stratégies et de modifications du protocole expérimental.
 
-## Organisation du code
+Les simulations des deux parties utilisent Python 3.10+ et la
+bibliothèque standard. Seule la régénération des graphiques de MESTI
+nécessite `matplotlib`.
 
-```
-dilemme/
-  jeu.py         matrice des gains et moteur d'une partie
-  strategies.py  stratégies (interface reinitialiser / jouer)
-  tournoi.py     tournoi tous contre tous, classement, affichage
-  __main__.py    ligne de commande
-tests/           tests unitaires
-resultats/       sorties des tournois
-```
-
-Python 3.10+ , aucune dépendance externe.
-
-## Exécution
+### Exécution
 
 Étape 1 — tournoi de base (5 parties de 200 tours, graine 42) :
 
@@ -68,18 +74,15 @@ L'option `--continuation W` remplace la durée fixe par une probabilité `W`
 de poursuivre la partie après chaque tour. Le classement est alors établi
 sur la moyenne de points par tour.
 
-## Tests
+### Tests
 
 ```
-python -m unittest -v
+python -B -m unittest -v tests.test_dilemme
 ```
 
 ---
 
-# Partie 2 — Sujet B : le jeu du tee-shirt
-
-Journaux : [partie_2/journal_mesti2.md](partie_2/journal_mesti2.md) (MESTI),
-[partie_2/journal_mbarki2.md](partie_2/journal_mbarki2.md) (M'BARKI).
+## Partie 2 — Sujet B : le jeu du tee-shirt
 
 ```
 partie_2/

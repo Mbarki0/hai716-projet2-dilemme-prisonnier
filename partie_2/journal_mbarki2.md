@@ -23,6 +23,16 @@ séparés. Un échec reste dans le calcul du taux d'accord. La durée moyenne
 porte sur les parties qui ont atteint l'unanimité, y compris au tour zéro
 si toutes les couleurs étaient déjà identiques.
 
+Les 20 agents permettent de former des paires complètes. Les 200 graines
+donnent plusieurs configurations de départ à comparer. La mémoire de 10
+rencontres sert de référence entre la fenêtre courte de 5 et celle de 30.
+La limite de 500 tours borne les essais, notamment ceux qui n'atteignent
+jamais l'unanimité avec la règle de copie.
+
+Le [jeu de base](journal_mesti2.md#3-étape-1--le-jeu-de-base) est détaillé
+par MESTI, avec les résultats sur 200 et 2 000 graines. Ces résultats servent
+de référence à la comparaison des nouvelles règles ci-dessous.
+
 ## 2. Étape 2 — nouvelles règles
 
 | Règle | Fonctionnement et origine | Comportement attendu |
