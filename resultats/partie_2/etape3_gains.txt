@@ -1,0 +1,3 @@
+gains | 20 agents | graines 0 à 199 | 500 tours maximum
+symetriques : 200/200 accords (100.0%) | rouge 110 | bleu 90 | durée moyenne des accords : 16.84 tours
+asymetriques : 200/200 accords (100.0%) | rouge 112 | bleu 88 | durée moyenne des accords : 19.02 tours

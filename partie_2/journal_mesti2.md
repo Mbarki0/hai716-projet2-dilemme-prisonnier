@@ -88,9 +88,9 @@ Récompense cumulée : 200/200 accords (100.0%) | rouge 110 | bleu 90 | durée :
 ![Trajectoires étape 1](../captures/partie_2/etape1_trajectoires.png)
 
 **Convergence.** Les deux règles mettent tout le monde d'accord dans les
-200 parties. En prolongeant chaque partie jusqu'au tour 500, l'accord est
-toujours encore là : il ne se défait jamais. Cela correspond à ce que dit le
-CM5 (« converge presque sûrement, reste stable »).
+200 parties. En prolongeant chaque partie, la population est encore
+unanime au tour 500 dans les 200 essais. Cela correspond à la stabilité
+attendue dans le CM5.
 
 **Vitesse.** La majorité simple est un peu plus rapide (médiane 13 tours
 contre 16). Avec le barème +2 / −1, un agent qui n'a porté qu'une couleur ne
@@ -329,10 +329,9 @@ Commande : `python -B -m partie_2.lancer_mesti voisinage`
   `test_tetus_ne_changent_pas_les_couleurs_des_autres`).
 - **Captures écrasées.** Les captures des sorties portaient le même nom que
   les graphiques et les remplaçaient. Renommées `sortie_*.png`.
-- **Code de M'BARKI arrivé le jour du rendu.** Le moteur a été écrit d'après
-  la note de passation (`simulate`, format de la mémoire). À l'arrivée de
-  son code, il manquait seulement `preparer_gains_asymetriques`, ajoutée au
-  moteur ; son lanceur fonctionne sans adaptateur.
+- **Intégration des expériences.** Le moteur et le lanceur partagent
+  `simulate` et le même format de mémoire. Le raccordement des gains
+  asymétriques a demandé l'ajout de `preparer_gains_asymetriques` au moteur.
 
 ---
 

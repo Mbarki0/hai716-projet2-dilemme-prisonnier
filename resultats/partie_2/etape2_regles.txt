@@ -1,0 +1,5 @@
+regles | 20 agents | graines 0 à 199 | 500 tours maximum
+Majorité simple : 200/200 accords (100.0%) | rouge 114 | bleu 86 | durée moyenne des accords : 13.78 tours
+Récompense cumulée : 200/200 accords (100.0%) | rouge 110 | bleu 90 | durée moyenne des accords : 16.84 tours
+Copie du dernier partenaire : 0/200 accords (0.0%) | rouge 0 | bleu 0 | durée moyenne des accords : aucune
+Tirage pondéré : 189/200 accords (94.5%) | rouge 99 | bleu 90 | durée moyenne des accords : 165.15 tours

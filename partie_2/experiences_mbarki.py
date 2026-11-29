@@ -28,9 +28,9 @@ def comparer_memoires(simulate, regle, *, longueurs, n_agents, graines, max_roun
 
 
 def calculer_gains_asymetriques(couleur_a, couleur_b, preference_a, preference_b):
-    """Renvoie les gains individuels de deux partenaires aux préférences fixes."""
+    """Renvoie 3 ou 2 par agent en cas d'accord, et -1 en cas de désaccord."""
     if couleur_a != couleur_b:
-        return 0, 0
+        return -1, -1
 
     gain_a = 3 if couleur_a == preference_a else 2
     gain_b = 3 if couleur_b == preference_b else 2

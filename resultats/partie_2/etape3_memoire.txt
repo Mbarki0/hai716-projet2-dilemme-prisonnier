@@ -1,0 +1,4 @@
+memoire | 20 agents | graines 0 à 199 | 500 tours maximum
+5 rencontres : 200/200 accords (100.0%) | rouge 109 | bleu 91 | durée moyenne des accords : 13.29 tours
+10 rencontres : 200/200 accords (100.0%) | rouge 110 | bleu 90 | durée moyenne des accords : 16.84 tours
+30 rencontres : 200/200 accords (100.0%) | rouge 112 | bleu 88 | durée moyenne des accords : 28.68 tours

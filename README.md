@@ -51,6 +51,13 @@ Options générales : `--graine N`, `--parties N`, `--tours N`,
 python -m dilemme etape1 --bruit 0.05
 ```
 
+Comparaisons avec une confrontation contre son double :
+
+```
+python -m dilemme etape1 --contre-soi
+python -m dilemme etape1 --bruit 0.05 --contre-soi
+```
+
 Étape 3 — horizon inconnu (durée moyenne de 200 tours) :
 
 ```
@@ -111,7 +118,15 @@ python -B -m partie_2.lancer_mbarki memoire --moteur partie_2.moteur
 python -B -m partie_2.lancer_mbarki gains --moteur partie_2.moteur
 ```
 
-Graphiques (après les commandes de MESTI, sorties enregistrées dans
+La comparaison mémoire utilise 5, 10 et 30 rencontres avec la récompense
+cumulée. Pour les gains asymétriques, chaque agent a une préférence fixe.
+Un accord vaut 3 pour la couleur préférée et 2 pour l'autre. Un désaccord
+vaut −1 pour les deux agents, comme dans le jeu de base. Les sorties
+`etape2_regles.txt`, `etape3_memoire.txt` et `etape3_gains.txt` sont
+archivées dans `resultats/partie_2/`.
+
+Graphiques (installer `matplotlib` avec `python -m pip install matplotlib`
+si nécessaire, puis lancer les commandes de MESTI et enregistrer les sorties dans
 `resultats/partie_2/`) :
 
 ```

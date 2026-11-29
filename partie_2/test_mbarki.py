@@ -101,7 +101,7 @@ class TestExperiences(unittest.TestCase):
         gains = calculer_gains_asymetriques
         self.assertEqual(gains("rouge", "rouge", "rouge", "bleu"), (3, 2))
         self.assertEqual(gains("bleu", "bleu", "rouge", "bleu"), (2, 3))
-        self.assertEqual(gains("rouge", "bleu", "rouge", "bleu"), (0, 0))
+        self.assertEqual(gains("rouge", "bleu", "rouge", "bleu"), (-1, -1))
         self.assertEqual(gains("rouge", "rouge", "bleu", "rouge"), (2, 3))
 
     def test_gains_compare_la_meme_regle_et_la_meme_memoire(self):
